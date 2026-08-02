@@ -1,0 +1,5 @@
+/offline-seed-generator
+/dist/
+*.exe
+*.test
+*.out
